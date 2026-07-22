@@ -1,0 +1,91 @@
+body {
+  background: #000; /* Black background */
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #d8bf2e;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+  margin-right: 40px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex: 1;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #d8bf2e, #bfa52a);
+  color: #000;
+}
+
+.contact {
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+  background: #111;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(216, 191, 46, 0.4);
+}
+
+.contact h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #d8bf2e;
+}
+
+.contact p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #d8bf2e;
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+}
+
+.contact button {
+  padding: 10px;
+  border: none;
+  background: #d8bf2e;
+  color: #000;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contact button:hover {
+  background: #000;
+  color: #d8bf2e;
+}
